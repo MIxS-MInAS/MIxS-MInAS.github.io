@@ -289,7 +289,7 @@ This information is already represented in the HostAssociated and HumanAsosiated
 
 ## How to reference exinct species
 
-First, check that your species not already in NCBI Taxonomy by searching for it here: https://www.ncbi.nlm.nih.gov/datasets/taxonomy/browser/.
+First, check that your species is not already in NCBI Taxonomy by searching for it here: https://www.ncbi.nlm.nih.gov/datasets/taxonomy/browser/.
 
 Unless you are the first to publish sequences from an extinct species (in which case, congratulations!), then the taxon should already be in the NCBI Taxonomy database, which is also used by the ENA.
 
